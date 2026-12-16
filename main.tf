@@ -82,3 +82,22 @@ resource "google_bigquery_job" "load_job_emp_csv" {
   ]
 }
 
+#3nd running
+
+resource "google_composer_environment" "gcp-raju-59-prod-composer-env" {
+  provider = google-beta
+  name = "gcp-raju-59-prod-composer-env"
+  region = "us-central1"
+
+  config {
+    software_config {
+      image_version = "IMAGE_VERSION"
+    }
+    node_config {
+      service_account = "rajucherry2072@gmail.com"
+    }
+  }
+}
+
+
+
